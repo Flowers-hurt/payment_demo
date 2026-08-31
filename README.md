@@ -1,3 +1,5 @@
+
+
 # 工程简介
 ## 一、微信支付
 > https://wechatpay-api.gitbook.io/wechatpay-api-v3/
@@ -40,7 +42,7 @@
     
     官网地址：https://ngrok.com/
     
-    启动ngrok，然后输入命令：ngrok http 8090，就可以获取地址了。
+    启动ngrok，然后输入命令：ngrok http 8090（application.yml 中 server.port 为 8090），就可以获取地址了。
     
     Web Interface     http://127.0.0.1:4040
     
